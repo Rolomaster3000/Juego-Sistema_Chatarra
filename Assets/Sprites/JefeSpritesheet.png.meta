@@ -1,0 +1,1440 @@
+fileFormatVersion: 2
+guid: 6350a4a896c4f83419c0de310484a2ae
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3208869821945144488
+    second: JefeSpritesheet_0
+  - first:
+      213: -3153924686205419858
+    second: JefeSpritesheet_1
+  - first:
+      213: -6930411731381854576
+    second: JefeSpritesheet_2
+  - first:
+      213: -2662616676708772919
+    second: JefeSpritesheet_3
+  - first:
+      213: 7223557085646763577
+    second: JefeSpritesheet_4
+  - first:
+      213: -2455994183947648788
+    second: JefeSpritesheet_5
+  - first:
+      213: -8159977311647314529
+    second: JefeSpritesheet_6
+  - first:
+      213: 2986081231046872295
+    second: JefeSpritesheet_7
+  - first:
+      213: -8633662802675715261
+    second: JefeSpritesheet_8
+  - first:
+      213: -5768389909215711003
+    second: JefeSpritesheet_9
+  - first:
+      213: 7845723260586178437
+    second: JefeSpritesheet_10
+  - first:
+      213: 6261102678014293767
+    second: JefeSpritesheet_11
+  - first:
+      213: -1468846271120696982
+    second: JefeSpritesheet_12
+  - first:
+      213: -6392251851378728740
+    second: JefeSpritesheet_13
+  - first:
+      213: 5811714284107165728
+    second: JefeSpritesheet_14
+  - first:
+      213: -1228363113980276794
+    second: JefeSpritesheet_15
+  - first:
+      213: -7446577151606328215
+    second: JefeSpritesheet_16
+  - first:
+      213: 7507026371700682979
+    second: JefeSpritesheet_17
+  - first:
+      213: 3970704310828814674
+    second: JefeSpritesheet_18
+  - first:
+      213: -5865265525192550228
+    second: JefeSpritesheet_19
+  - first:
+      213: 2668253544485501587
+    second: JefeSpritesheet_20
+  - first:
+      213: -1824568674171383866
+    second: JefeSpritesheet_21
+  - first:
+      213: 6189276136487797069
+    second: JefeSpritesheet_22
+  - first:
+      213: 9014760918697562925
+    second: JefeSpritesheet_23
+  - first:
+      213: 7626837822560312202
+    second: JefeSpritesheet_24
+  - first:
+      213: -9172055832100485582
+    second: JefeSpritesheet_25
+  - first:
+      213: 6137452552167578671
+    second: JefeSpritesheet_26
+  - first:
+      213: 9179739149036313154
+    second: JefeSpritesheet_27
+  - first:
+      213: 7060507306943794910
+    second: JefeSpritesheet_28
+  - first:
+      213: -1068962471514265091
+    second: JefeSpritesheet_29
+  - first:
+      213: -75690645567031850
+    second: JefeSpritesheet_30
+  - first:
+      213: -7480518310750918785
+    second: JefeSpritesheet_31
+  - first:
+      213: 908107503485071574
+    second: JefeSpritesheet_32
+  - first:
+      213: 7853447076062942443
+    second: JefeSpritesheet_33
+  - first:
+      213: -3972380331937544623
+    second: JefeSpritesheet_34
+  - first:
+      213: 2977084023880907014
+    second: JefeSpritesheet_35
+  - first:
+      213: 9103871859900076265
+    second: JefeSpritesheet_36
+  - first:
+      213: -8070368837910351914
+    second: JefeSpritesheet_37
+  - first:
+      213: 131971632551754124
+    second: JefeSpritesheet_38
+  - first:
+      213: -4365323077433921892
+    second: JefeSpritesheet_39
+  - first:
+      213: -2212162423912743872
+    second: JefeSpritesheet_40
+  - first:
+      213: 4121946344592490892
+    second: JefeSpritesheet_41
+  - first:
+      213: 5937165986222993084
+    second: JefeSpritesheet_42
+  - first:
+      213: 7664511077089116004
+    second: JefeSpritesheet_43
+  - first:
+      213: -8589776199049988712
+    second: JefeSpritesheet_44
+  - first:
+      213: -6551769961176284615
+    second: JefeSpritesheet_45
+  - first:
+      213: -5976381737687309760
+    second: JefeSpritesheet_46
+  - first:
+      213: 3634498820620527439
+    second: JefeSpritesheet_47
+  - first:
+      213: -1256240807094533492
+    second: JefeSpritesheet_48
+  - first:
+      213: 6507562675406488366
+    second: JefeSpritesheet_49
+  - first:
+      213: -1929229423925437895
+    second: JefeSpritesheet_50
+  - first:
+      213: 5847603610564889141
+    second: JefeSpritesheet_51
+  - first:
+      213: 845013220461167964
+    second: JefeSpritesheet_52
+  - first:
+      213: 6411059513646008409
+    second: JefeSpritesheet_53
+  - first:
+      213: 6769172953947780328
+    second: JefeSpritesheet_54
+  externalObjects: {}
+  serializedVersion: 11
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: -1
+    mipBias: -100
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 40
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: JefeSpritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 179
+        width: 174
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 85b1d74f5edc773d0800000000000000
+      internalID: -3208869821945144488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 243
+        width: 25
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eaef36645320b34d0800000000000000
+      internalID: -3153924686205419858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 244
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 09ed8cbcf3b32df90800000000000000
+      internalID: -6930411731381854576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 243
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9c31ebb5d3c7c0bd0800000000000000
+      internalID: -2662616676708772919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 242
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9363bb8b5ea3f3460800000000000000
+      internalID: 7223557085646763577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 226
+        width: 11
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce000675d4e8aedd0800000000000000
+      internalID: -2455994183947648788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 222
+        width: 13
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9dc3045edfe1ce80800000000000000
+      internalID: -8159977311647314529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 209
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ec82070f01b07920800000000000000
+      internalID: 2986081231046872295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 215
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 343b2009c611f2880800000000000000
+      internalID: -8633662802675715261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 371
+        y: 224
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e0ff3790ff82ffa0800000000000000
+      internalID: -5768389909215711003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 389
+        y: 178
+        width: 10
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5873241bcbb91ec60800000000000000
+      internalID: 7845723260586178437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 218
+        width: 14
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 707f94186b7e3e650800000000000000
+      internalID: 6261102678014293767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_12
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 216
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a699134491c9d9be0800000000000000
+      internalID: -1468846271120696982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_13
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 192
+        width: 11
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd0ecbb0fc82a47a0800000000000000
+      internalID: -6392251851378728740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_14
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 209
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0207540895b57a050800000000000000
+      internalID: 5811714284107165728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_15
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 207
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cf4308814af3fee0800000000000000
+      internalID: -1228363113980276794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_16
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 178
+        width: 15
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 964f6f5c88178a890800000000000000
+      internalID: -7446577151606328215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_17
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 178
+        width: 11
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3e075bc06b05e2860800000000000000
+      internalID: 7507026371700682979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_18
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 178
+        width: 11
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25150137886ca1730800000000000000
+      internalID: 3970704310828814674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_19
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 178
+        width: 15
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca89d8194146a9ea0800000000000000
+      internalID: -5865265525192550228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_20
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 174
+        width: 22
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39a3cb1367a870520800000000000000
+      internalID: 2668253544485501587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_21
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 177
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6cf85b33574dda6e0800000000000000
+      internalID: -1824568674171383866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_22
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 175
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d41482c9ad9b4e550800000000000000
+      internalID: 6189276136487797069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_23
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 184
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d23da061b4dda1d70800000000000000
+      internalID: 9014760918697562925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_24
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 178
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8b98354798f7d960800000000000000
+      internalID: 7626837822560312202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_25
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 9
+        width: 175
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 236c99bf0df46b080800000000000000
+      internalID: -9172055832100485582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_26
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 144
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2c53cd149c9c2550800000000000000
+      internalID: 6137452552167578671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_27
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 137
+        width: 17
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24a5e05ae1cf46f70800000000000000
+      internalID: 9179739149036313154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_28
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 139
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ede4f6cccf5fbf160800000000000000
+      internalID: 7060507306943794910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_29
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 148
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df92b27bb484a21f0800000000000000
+      internalID: -1068962471514265091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_30
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 122
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d5382642c713fef0800000000000000
+      internalID: -75690645567031850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_31
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 98
+        width: 14
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f77e2e7da3cdf2890800000000000000
+      internalID: -7480518310750918785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_32
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 109
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d0381b86fe3a9c00800000000000000
+      internalID: 908107503485071574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_33
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 102
+        width: 14
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be4df0f918c0dfc60800000000000000
+      internalID: 7853447076062942443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_34
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 108
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1564d1a72254fd8c0800000000000000
+      internalID: -3972380331937544623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_35
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 86
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60979ed752ab05920800000000000000
+      internalID: 2977084023880907014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_36
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 107
+        width: 52
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e0d402e833775e70800000000000000
+      internalID: 9103871859900076265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_37
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 82
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6dfa8f1fc4a400090800000000000000
+      internalID: -8070368837910351914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_38
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 82
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c89fca6208bd4d100800000000000000
+      internalID: 131971632551754124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_39
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 11
+        width: 18
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c9e6cbf1ac14b63c0800000000000000
+      internalID: -4365323077433921892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_40
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 11
+        width: 15
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04cb639fef1dc41e0800000000000000
+      internalID: -2212162423912743872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_41
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 11
+        width: 18
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c81c7a48c58143930800000000000000
+      internalID: 4121946344592490892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_42
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 47
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbe6a5d020d056250800000000000000
+      internalID: 5937165986222993084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_43
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 52
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46f71fe5730dd5a60800000000000000
+      internalID: 7664511077089116004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_44
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 51
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 895358bbe0cfac880800000000000000
+      internalID: -8589776199049988712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_45
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 67
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 932430edeef6315a0800000000000000
+      internalID: -6551769961176284615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_46
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 67
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 042240b4970af0da0800000000000000
+      internalID: -5976381737687309760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_47
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 50
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f47a9a3cb65507230800000000000000
+      internalID: 3634498820620527439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_48
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 50
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c82c7cc44afe09ee0800000000000000
+      internalID: -1256240807094533492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_49
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 13
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e23c13556c18f4a50800000000000000
+      internalID: 6507562675406488366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_50
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 23
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93a51b87f000a35e0800000000000000
+      internalID: -1929229423925437895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_51
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 23
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53a030b708cd62150800000000000000
+      internalID: 5847603610564889141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_52
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 33
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55c8140c071abb00800000000000000
+      internalID: 845013220461167964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_53
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 33
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95842c019a8a8f850800000000000000
+      internalID: 6411059513646008409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JefeSpritesheet_54
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 18
+        width: 44
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e43d3fdfeee0fd50800000000000000
+      internalID: 6769172953947780328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
